@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}.container{max-width:390px;margin-left:auto;margin-right:auto;padding-left:20px;padding-right:20px}.header{padding:16px 25px;border-bottom-right-radius:24px;border-bottom-left-radius:24px;border-bottom-width:1px;border-bottom:1px solid #13A578;max-width:390px;width:100%;margin-left:auto;margin-right:auto;margin-bottom:14px}.header__container{display:flex;align-items:center;justify-content:space-between}.header__calendar{font-family:PoppinsMedium;font-weight:500;font-size:16px;line-height:100%;display:flex;align-items:center;gap:8px}.header__time{font-family:PoppinsMedium;font-weight:500;font-size:18px;line-height:100%;display:flex;align-items:center;gap:8px}.hero{padding-top:7px;padding-bottom:-20px}.wrapper{position:relative}.right{position:absolute;height:auto;right:-30px;bottom:90px}.left{position:absolute;left:-30px;top:-40px;height:auto}.hero__title{font-family:Antonio;font-weight:700;font-size:clamp(20px, 7vw, 29px);line-height:110%;text-align:center;color:#000;margin-bottom:2px}.hero__title span{color:#13A578}.hero__text{font-family:PoppinsRegular;font-weight:400;font-size:16px;line-height:100%;text-align:center;margin-bottom:21px}.logo{height:auto;margin-left:auto;margin-right:auto;display:flex;position:relative;z-index:11;left:20px;max-width:288px;width:100%}.hero__btn{font-family:Antonio;font-weight:700;font-size:28px;line-height:27.9px;text-align:center;max-width:354px;width:100%;padding:28px 5px;background:linear-gradient(90deg,#00967D 0%,#00CC8D 50%,#00967D 100%);box-shadow:0 6px 0 0 #006D5A;border:none;border-radius:16px;color:#fff;margin-top:-50px;margin-bottom:30px;position:relative;z-index:20}.hero__center{max-width:354px;width:100%;margin-left:auto;margin-right:auto;border:1px solid #009B7F;box-shadow:0 4px 9.3px 0 #00C88C;;border-radius:10px;padding:6px 2px 6px 7px;display:flex;align-items:center;gap:11px}.center__flex__title{font-family:PoppinsExtraBold;font-weight:800;font-size:clamp(12px, 4vw, 16px);line-height:100%;margin-bottom:2px}.center__flex__text{font-family:PoppinsRegular;font-weight:400;font-size:clamp(10px, 3vw, 16px);line-height:140%}.book{height:auto}.hero__bottom{padding-top:28px;display:flex;align-items:center;flex-direction:column;align-items:center}.bottom__title{font-family:PoppinsBold;font-weight:700;font-size:22px;line-height:100%;text-align:center;color:#000;margin-bottom:20px}.bottom__wrapper{max-width:323px;width:100%;border:1px solid #009B7F;margin-bottom:80px}.bottom__col{padding:11px 9px 10px 9px;display:flex;align-items:center;gap:9px}.bottom__col__text{font-family:PoppinsRegular;font-weight:400;font-size:16px;line-height:100%}
+  </style>
+  <link rel="stylesheet" href="./css/main.css" media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet" href="./css/main.css" />
+  </noscript>
+
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header__container container">
+      <p class="header__calendar"><img src="./images/header/calendar.svg" alt="calendar" width="20" height="20"
+          loading="lazy" decoding="async">1-2-May</p>
+      <p class="header__time">
+        <img src="./images/header/clock.svg" width="17" height="17" loading="lazy" decoding="async" alt="clock"> 20:00
+      </p>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero__container container">
+        <h2 class="hero__title">
+          ARAB HARFLARINI YODLAMASDAN <br>
+          <span>OSON O‘RGANISH USULLARI</span>
+        </h2>
+        <p class="hero__text">Amaliyotda sinalgan samarali <br>
+          texnikalarni o‘rgataman!</p>
+        <div class="wrapper">
+          <img src="./images/hero/left.avif" width="181" height="410" loading="lazy" decoding="async" class="left"
+            alt="left">
+          <img src="./images/hero/logo.avif" width="288" height="384" fetchpriority="high" decoding="async" alt="img"
+            class="logo">
+          <button class="hero__btn" id="open">BEPUL QATNASHISH</button>
+          <img src="./images/hero/right.svg" alt="right" width="317" height="564" decoding="async" loading="lazy"
+            class="right">
+        </div>
+        <div class="hero__center">
+          <img src="./images/hero/book.avif" width="79" height="69" loading="lazy" decoding="asynclt=" alt="bookImg"
+            class="book">
+          <div class="center__flex">
+            <h4 class="center__flex__title">MAXSUS SOVG‘A:</h4>
+            <p class="center__flex__text">Muslima Ayol-Qizlarimiz uchun <br> <b>Baraka Duolar To‘plami</b></p>
+          </div>
+        </div>
+        <div class="hero__bottom">
+          <h2 class="bottom__title">BEPUL DARSDA SIZ:</h2>
+          <div class="bottom__wrapper">
+            <div class="bottom__col">
+              <img src="./images/hero/sticy.svg" width="21" height="21" loading="lazy" decoding="async" alt="sticky">
+              <p class="bottom__col__text">
+                Arab harflarini <b>tez va oson</b><br> o‘rganish usullari bilib olasiz
+              </p>
+            </div>
+            <div class="bottom__col">
+              <img src="./images/hero/sticy.svg" width="21" height="21" loading="lazy" decoding="async" alt="sticky">
+              <p class="bottom__col__text">
+                Arab harflarini <b>tez va oson</b><br> o‘rganish usullari bilib olasiz
+              </p>
+            </div>
+            <div class="bottom__col">
+              <img src="./images/hero/sticy.svg" width="21" height="21" loading="lazy" decoding="async" alt="sticky">
+              <p class="bottom__col__text">
+                Arab harflarini <b>tez va oson</b><br> o‘rganish usullari bilib olasiz
+              </p>
+            </div>
+            <div class="bottom__col">
+              <img src="./images/hero/sticy.svg" width="21" height="21" loading="lazy" decoding="async" alt="sticky">
+              <p class="bottom__col__text">
+                Arab harflarini <b>tez va oson</b><br> o‘rganish usullari bilib olasiz
+              </p>
+            </div>
+          </div>
+          <button class="hero__btn" id="open">BEPUL QATNASHISH</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="registrationModal" class="homeModal" style="display: none">
+    <div class="homeModalOverlay"></div>
+    <div class="homeFormContainer">
+      <button class="closeButton" id="closeModalBtn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 12 12" fill="none">
+          <path d="M1 11L11 1M1 1.00001L11 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div class="homeFormTop">
+        <h1 class="homeFormTopTitle">
+          Ro'yxatdan o'tish uchun <br> ma'lumotlaringizni kiriting!
+        </h1>
+      </div>
+      <form id="registrationForm" name="contact-form">
+        <div class="HomeFormRow">
+          <label class="HomeFormRowLabel" for="name">Ismingiz:</label>
+          <input class="HomeFormRowInput" type="text" id="name" name="name" placeholder="Ismingizni kiriting"
+            autocomplete="name" />
+          <p class="homeFormErrorText" id="nameError" style="display: none">❌ Ismingizni kiriting!</p>
+        </div>
+
+        <div class="HomeFormRow">
+          <label class="HomeFormRowLabel" for="phone">Telefon raqamingiz:</label>
+          <div class="phone-input-container">
+            <button type="button" class="selected-country" id="selectedCountry">
+              <div id="selectedCountryFlag" style="display: flex; align-items: center;"></div>
+              <svg id="dropdownIcon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+              <span class="selected-code" id="selectedCountryCodeText">+998</span>
+            </button>
+            <div class="country-dropdown" id="countryDropdown" style="display:none"></div>
+            <div class="phone-field" style="flex: 1;">
+              <input class="HomeFormRowInput phone-input" type="tel" id="phone" name="phone" inputmode="numeric"
+                placeholder="88 888 88 88" autocomplete="tel"
+                style="border: none; background-color: transparent; padding-left: 5px; width: 100%;" />
+            </div>
+          </div>
+          <p class="homeFormErrorText" id="phoneError" style="display:none">❌ Telefon raqam mos emas!</p>
+        </div>
+
+        <button type="submit" class="HomeFormBtn" id="submitBtn">DAVOM ETISH</button>
+      </form>
+    </div>
+  </div>
+
+  <script defer src="./js/phoneFormatter.js"></script>
+  <script defer src="./js/app.js"></script>
+
+</body>
+
+</html>
